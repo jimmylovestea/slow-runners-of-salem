@@ -138,7 +138,7 @@ params:
     title: "Slow Runners of Salem"
     subtitle: "Empowering slow, or fast, runners through community and friendship."
     content: |- 
-      Come run with us Sunday mornings, Wednesday evenings, and Friday mornings. 
+      Come run with us on Sunday, Tuesday, Wednesday, and Friday.. 
       [Visit our Instagram for times and meeting locations.](https://www.instagram.com/slowrunnersofsalem/)
     image: logo.png
     bottomImage:
@@ -158,8 +158,8 @@ params:
           url: https://www.facebook.com/profile.php?id=61575112625515
         - icon: fab fa-strava
           url: https://www.strava.com/clubs/SlowRunnersofSalem
-        - icon: fab fa-telegram
-          url: https://t.me/+3oosV2vJo78zYjg5
+        - icon: fab fa-discord
+          url: https://discord.gg/v4dUj9J26
       # customIcons:
       #   - icon: /fav.png
       #     url: "https://example.com"

@@ -19,11 +19,13 @@
           <div class="title mb-5">
             <h1 class="text-center mb-4">{{ .Title }}</h1>
             <div class="text-center">
-              {{ if .Params.author }}
-                {{ .Params.author }}
-                <small>|</small>
-              {{ end }}
-              {{ .Date.Format (.Site.Params.datesFormat.article | default "Jan 2, 2006") }}
+{{ if .Params.author }}
+  {{ .Params.author }}
+{{ end }}
+{{ if not .Params.hideDate }}
+  {{ if .Params.author }}<small>|</small>{{ end }}
+  {{ .Date.Format (.Site.Params.datesFormat.article | default "Jan 2, 2006") }}
+{{ end }}
 
               {{ if or (.Site.Params.singlePages.readTime.enable | default true) (.Params.enableReadingTime) }}
               <span id="readingTime">
